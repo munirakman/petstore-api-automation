@@ -1,0 +1,40 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "User",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "integer",
+      "description": "Unique identifier for the user"
+    },
+    "username": {
+      "type": "string",
+      "description": "Username"
+    },
+    "firstName": {
+      "type": "string",
+      "description": "First name"
+    },
+    "lastName": {
+      "type": "string",
+      "description": "Last name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email address"
+    },
+    "password": {
+      "type": "string",
+      "description": "Password"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number"
+    },
+    "userStatus": {
+      "type": "integer",
+      "description": "User status (1 = active)"
+    }
+  },
+  "required": ["username"]
+}
